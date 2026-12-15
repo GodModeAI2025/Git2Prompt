@@ -88,4 +88,4 @@ Aktueller Stand dieses Repositories:
 
 ## Lizenz
 
-Dieses Repository steht unter der MIT-Lizenz. Siehe [LICENSE](LICENSE).
+Privates Forschungs- und Schulungsprojekt. Dieses Repository steht unter der MIT-Lizenz. Siehe [LICENSE](LICENSE).
